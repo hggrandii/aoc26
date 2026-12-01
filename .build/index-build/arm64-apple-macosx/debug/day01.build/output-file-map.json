@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/primary.swiftdeps"
+  },
+  "/Users/drottinn/Documents/git/aoc26/day01/main.swift": {
+    "dependencies": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/main.d",
+    "object": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/main.swift.o",
+    "swiftmodule": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/main.swiftdeps",
+    "diagnostics": "/Users/drottinn/Documents/git/aoc26/.build/index-build/arm64-apple-macosx/debug/day01.build/main.dia"  }
+}
