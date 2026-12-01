@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'day01-product' in project 'aoc26' (no dependencies)
