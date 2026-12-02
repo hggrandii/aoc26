@@ -1,4 +1,5 @@
 import Foundation
+import hm
 
 @main
 struct Day01 {

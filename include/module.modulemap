@@ -1,0 +1,5 @@
+module hm {
+  header "hm.h"
+  link "hm"
+  export *
+}
