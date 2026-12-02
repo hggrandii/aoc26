@@ -18,4 +18,14 @@ pub fn build(b: *std.Build) void {
     });
 
     b.installArtifact(lib);
+
+    const run = b.step("run", "Build the Zig library, then `swift run` the day given by -Dday=N");
+    if (b.option(u8, "day", "Day to run, example = -Dday=2")) |day| {
+        const swift = b.addSystemCommand(&.{ "swift", "run", b.fmt("day{d:0>2}", .{day}) });
+        swift.setCwd(b.path("."));
+        swift.step.dependOn(b.getInstallStep());
+        run.dependOn(&swift.step);
+    } else {
+        run.dependOn(&b.addFail("which day? pass -Dday=N").step);
+    }
 }

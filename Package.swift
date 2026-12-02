@@ -1,7 +1,7 @@
 // swift-tools-version: 6.4
 import PackageDescription
 
-let days = ["day01"]
+let days = ["day01", "day02"]
 let zigLib = "\(Context.packageDirectory)/zig-out/lib"
 
 let dayTargets: [Target] = days.map {
