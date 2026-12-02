@@ -3,16 +3,19 @@ import Foundation
 @main
 struct Day01 {
     static func main() throws {
-        let path = "input/01.txt"
+        let path = "01.txt"
         let ids = try readIDs(path)
         print(part1(ids))
-        let path2 = "input/02.txt"
+        let path2 = "02.txt"
         let ids2 = try readIDs(path2)
         print(part2(ids2))
     }
 
-    static func readIDs(_ path: String) throws -> [Int] {
-        let text = try String(contentsOfFile: path, encoding: .utf8)
+    static func readIDs(_ name: String) throws -> [Int] {
+        guard let url = Bundle.module.url(forResource: name, withExtension: nil) else {
+            throw CocoaError(.fileNoSuchFile)
+        }
+        let text = try String(contentsOf: url, encoding: .utf8)
         return text.split(separator: "\n").compactMap { Int($0) }
     }
 
